@@ -1,0 +1,14 @@
+[mcp_servers.rea]
+command = "/usr/bin/toolbox"
+args = [
+  "run", "env",
+  "GHIDRA_INSTALL_DIR=/opt/ghidra",
+  "JAVA_HOME=/usr/lib/jvm/java",
+  "REA_ANALYSIS_PROVIDER=ghidra",
+  "REA_BINWALK_COMMAND=/usr/bin/binwalk",
+  "REA_UNBLOB_COMMAND=unblob",
+  "rea", "--mcp"
+]
+env_vars = ["XDG_RUNTIME_DIR"]
+startup_timeout_sec = 60
+tool_timeout_sec = 300
